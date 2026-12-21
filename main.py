@@ -1,14 +1,14 @@
 """Text From Dad entry.
 
-v3 money cluster: sent the $40, memo says for gas so mother thinks
-dad is responsible, spend it on gas.
+v4 garage fridge cluster: last Coke moved for oat milk, dad drank
+the oat milk out of spite, it was fine, do not tell mother.
 """
 import os
 
 LINE = (
-    "I sent the $40. The memo says 'for gas' so your mother thinks I'm "
-    "responsible. Spend it on gas, and send me a photo of the pump. "
-    "- Dad"
+    "You moved my last Coke in the garage fridge to make room for oat "
+    "milk. I drank the oat milk out of spite. It was fine. Don't tell "
+    "your mother. - Dad"
 )
 
 
