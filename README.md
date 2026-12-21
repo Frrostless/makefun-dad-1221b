@@ -4,9 +4,8 @@
 [![make.fun rank](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/Frrostless/makefun-dad-1221b/rank.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
 [![make.fun reward](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/Frrostless/makefun-dad-1221b/reward.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
 
-One dad text, 160 characters or fewer: last Coke moved for oat milk,
-dad drank the oat milk out of spite, it was fine, mother must not
-know.
+One dad text, 160 characters or fewer: not lost, scenic route, there
+at 6 or 6:40 if the road has a hardware store.
 
 ## Run
 

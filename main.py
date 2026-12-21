@@ -1,14 +1,14 @@
 """Text From Dad entry.
 
-v4 garage fridge cluster: last Coke moved for oat milk, dad drank
-the oat milk out of spite, it was fine, do not tell mother.
+v5 GPS cluster: not lost, scenic route, there at 6 or 6:40 if the
+road has a hardware store.
 """
 import os
 
 LINE = (
-    "You moved my last Coke in the garage fridge to make room for oat "
-    "milk. I drank the oat milk out of spite. It was fine. Don't tell "
-    "your mother. - Dad"
+    "I'm not lost, the GPS is taking the scenic route. Tell your "
+    "mother we'll be there at 6, or 6:40 if this road has a hardware "
+    "store. - Dad"
 )
 
 
