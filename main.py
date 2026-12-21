@@ -1,14 +1,14 @@
 """Text From Dad entry.
 
-v1 thermostat cluster: mother as witness, 71 back to 68, sticky note,
-everyone pretends nobody touched it, dad sign-off.
+v2 truck cluster: returned with 12 miles of gas and a fry under the
+seat, dad filled it, ate the fry, sister gets it Saturday.
 """
 import os
 
 LINE = (
-    "Your mother says the thermostat was at 71. I set it back to 68, "
-    "put a sticky note on it, and we're all acting like nobody touched "
-    "it. - Dad"
+    "You returned my truck with 12 miles of gas and a french fry under "
+    "the seat. I filled it, ate the fry, and your sister gets it "
+    "Saturday. - Dad"
 )
 
 
