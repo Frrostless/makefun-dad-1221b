@@ -1,14 +1,14 @@
 """Text From Dad entry.
 
-v2 truck cluster: returned with 12 miles of gas and a fry under the
-seat, dad filled it, ate the fry, sister gets it Saturday.
+v3 money cluster: sent the $40, memo says for gas so mother thinks
+dad is responsible, spend it on gas.
 """
 import os
 
 LINE = (
-    "You returned my truck with 12 miles of gas and a french fry under "
-    "the seat. I filled it, ate the fry, and your sister gets it "
-    "Saturday. - Dad"
+    "I sent the $40. The memo says 'for gas' so your mother thinks I'm "
+    "responsible. Spend it on gas, and send me a photo of the pump. "
+    "- Dad"
 )
 
 
